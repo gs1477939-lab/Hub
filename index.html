@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Canal - Crescimento Digital</title>
+    <meta name="description" content="Confira meus vídeos e ajude meu canal a crescer!">
+    <meta name="keywords" content="youtube, videos, crescimento, inscritos">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #0f0f0f;
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #ff0000, #ff5e00);
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid #fff;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        /* Navigation */
+        nav {
+            background: #1c1c1c;
+            padding: 10px 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: #ff5e00;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #fff;
+        }
+
+        /* Videos Section */
+        .videos {
+            padding: 40px 0;
+        }
+        
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .video-card {
+            background: #1c1c1c;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 94, 0, 0.3);
+        }
+        
+        .video-card iframe {
+            width: 100%;
+            height: 200px;
+            border: none;
+        }
+        
+        .video-info {
+            padding: 15px;
+        }
+        
+        .video-info h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #ff5e00;
+        }
+        
+        .video-info p {
+            color: #ccc;
+        }
+
+        /* CTA Section */
+        .cta {
+            text-align: center;
+            padding: 40px 0;
+            background: #1c1c1c;
+            margin: 40px 0;
+            border-radius: 10px;
+        }
+        
+        .cta h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #ff5e00;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .cta-button {
+            background: #ff0000;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .cta-button:hover {
+            background: #ff5e00;
+        }
+
+        /* Social Links */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        
+        .social-icon:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #000;
+            margin-top: 40px;
+        }
+        
+        footer p {
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 5px 0;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>🎬 Meu Canal de Vídeos</h1>
+            <p>Compartilhe e cresça comigo! Inscreva-se e apoie o canal.</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#videos">Vídeos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Videos Section -->
+    <section id="videos" class="videos container">
+        <h2>Últimos Vídeos</h2>
+        <div class="video-grid" id="video-container">
+            <!-- Os vídeos serão carregados aqui pelo JavaScript -->
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta container">
+        <h2>🔥 Ajuda aí, me segue nas redes!</h2>
+        <p>Compartilhe este site para ajudar o canal a crescer.</p>
+        
+        <div class="cta-buttons">
+            <a href="https://www.youtube.com/channel/SEU_CANAL_AQUI?sub_confirmation=1" class="cta-button" target="_blank">Inscreva-se</a>
+            <button onclick="shareSite()" class="cta-button">Compartilhar Agora</button>
+        </div>
+        
+        <div class="social-links">
+            <a href="https://youtube.com/SEU_CANAL" class="social-icon" target="_blank">YT</a>
+            <a href="https://instagram.com/SEU_INSTAGRAM" class="social-icon" target="_blank">IG</a>
+            <a href="https://tiktok.com/@SEU_TIKTOK" class="social-icon" target="_blank">TT</a>
+            <a href="https://twitter.com/SEU_TWITTER" class="social-icon" target="_blank">X</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="container" style="padding: 40px 0;">
+        <h2>Sobre o Canal</h2>
+        <p style="margin-top: 20px;">Olá! Aqui é o lugar onde compartilho meus vídeos e experiências. Meu objetivo é crescer junto com vocês e criar uma comunidade incrível! Todo apoio é bem-vindo - inscreva-se, compartilhe e deixe seu like nos vídeos!</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="container" style="padding: 40px 0;">
+        <h2>Contato</h2>
+        <p style="margin-top: 20px;">Para parcerias e colaborações, entre em contato pelo email: <strong>seuemail@exemplo.com</strong></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2023 Meu Canal. Todos os direitos reservados.</p>
+            <p>Site desenvolvido para crescimento do canal</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lista de vídeos - ADICIONE SEUS VÍDEOS AQUI!
+        const videos = [
+            { 
+                id: 'VIDEO_ID_1', 
+                title: 'Título do Vídeo 1', 
+                description: 'Descrição breve do vídeo. Não esqueça de curtir e compartilhar!' 
+            },
+            { 
+                id: 'VIDEO_ID_2', 
+                title: 'Título do Vídeo 2', 
+                description: 'Descrição breve do vídeo. Deixe seu comentário!' 
+            },
+            // Adicione mais vídeos conforme necessário
+            { 
+                id: 'VIDEO_ID_3', 
+                title: 'Título do Vídeo 3', 
+                description: 'Descrição breve do vídeo. Inscreva-se no canal!' 
+            }
+        ];
+
+        // Função para carregar vídeos
+        function loadVideos() {
+            const videoContainer = document.getElementById('video-container');
+            videoContainer.innerHTML = '';
+            
+            videos.forEach(video => {
+                const videoCard = document.createElement('div');
+                videoCard.className = 'video-card';
+                videoCard.innerHTML = `
+                    <iframe 
+                        src="https://www.youtube.com/embed/${video.id}" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                    <div class="video-info">
+                        <h3>${video.title}</h3>
+                        <p>${video.description}</p>
+                    </div>
+                `;
+                videoContainer.appendChild(videoCard);
+            });
+        }
+
+        // Função para compartilhar o site
+        function shareSite() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Confira este canal incrível!',
+                    text: 'Dá uma olhada nesse canal que eu curto!',
+                    url: window.location.href
+                })
+                .then(() => console.log('Compartilhado com sucesso!'))
+                .catch((error) => console.error('Erro ao compartilhar:', error));
+            } else {
+                alert('Copie o link e compartilhe manualmente: ' + window.location.href);
+            }
+        }
+
+        // Google Analytics (SUBSTITUA PELO SEU ID)
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'SEU_ID_DO_ANALYTICS');
+
+        // Carrega os vídeos quando a página é aberta
+        window.onload = loadVideos;
+    </script>
+
+    <!-- Google Analytics Script -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=SEU_ID_DO_ANALYTICS"></script>
+</body>
+      </html>
